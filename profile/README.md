@@ -18,20 +18,16 @@
 
 **The Metric System for Science & Modern Computing · *One Standard. Every Reality. Every Machine.***
 
-For eighty years, science and computing have relied on disconnected formats built on rounding approximations where basic addition does not even match across different processors. Today, global semiconductor spending exceeds `$1 trillion+`, yet **40%–98%** of peak compute sits idle waiting on memory while **60%–80%** of energy is burned moving data rather than performing useful work.
-
-**Chroma Labs, Inc.** establishes a single, exact, deterministic standard of representation, measurement, and communication across scientific disciplines and computer architectures. Core engines deploy **purely as software on unmodified, off-the-shelf (COTS) commercial hardware today**—not `$10,000+` datacenter cards, and with zero custom silicon required to start—while actively scaling across workloads toward multi-node clusters, independent laboratory replication, and clean portability into post-Moore computing platforms.
+**Chroma Labs, Inc.** is building a unified, exact, deterministic standard of representation, measurement, and communication across scientific disciplines and computer architectures. Core engines deploy **purely as software on unmodified, off-the-shelf (COTS) commercial hardware today**—not `$10,000+` datacenter cards, and with zero custom silicon required to start—while actively scaling across workloads toward multi-node clusters, independent laboratory verification, and clean portability into post-Moore computing platforms.
 
 ---
 
-### Verified Black-Box Pillars *(Measured on Off-the-Shelf COTS Hardware)*
+### Focus Areas
 
-| Domain Pillar | Measured Black-Box Results |
-| :--- | :--- |
-| **Semiconductor Design & Verification** | Up to **119× faster** chip behavior simulation and **547×–3,500× faster** gate verification with **zero bit errors**. |
-| **Quantum-Resistant Security** | **100% pass rate (480/480)** on official U.S. NIST post-quantum tests, up to **2.4× faster** than OpenSSL, with zero third-party dependencies. |
-| **AI & Edge Systems** | Runs **7-billion-parameter AI** inside under **5 GB** of graphics memory where standard PyTorch runs out of memory, with **2.8× faster** generation. |
-| **Data Infrastructure & Formal Assurance** | **7× faster** analytics than PostgreSQL and **18× faster** than SQLite, backed by **3,500+ machine-verified mathematical proofs** guaranteeing identical CPU and GPU answers. |
+- **Semiconductor Design & Verification:** Exact, deterministic chip behavior simulation and gate-level verification with zero bit errors.
+- **Quantum-Resistant Security:** Zero-dependency post-quantum cryptographic engineering aligned with U.S. NIST standards.
+- **AI & Edge Systems:** High-efficiency model execution and deterministic inference inside tight memory budgets on commercial hardware.
+- **Data Infrastructure & Formal Assurance:** High-throughput analytical infrastructure backed by machine-checked Lean 4 mathematical proofs guaranteeing identical CPU and GPU execution.
 
 ---
 
@@ -39,7 +35,7 @@ For eighty years, science and computing have relied on disconnected formats buil
 
 | Attribute | Official Record |
 | :--- | :--- |
-| **Founder Research ID (ORCID)** | [`0009-0003-1020-0348`](https://orcid.org/0009-0003-1020-0348) *(Michael Reser — Founder, CEO, CTO & Principal Systems Architect)* |
+| **Founder Research ID (ORCID)** | [`0009-0003-1020-0348`](https://orcid.org/0009-0003-1020-0348) *(Michael Reser — Founder, Chief Executive Officer & Principal Systems Architect)* |
 | **Program Pedigree** | NSF Regional I-Corps Alumnus |
 | **Corporate & IP Standing** | Texas C-Corporation · U.S. Army Veteran-Owned · Non-FOCI U.S. Cap Table · 100% Company-Owned Proprietary IP |
 | **Leadership & Advisory Council** | Executive leadership & scientific/policy advisory council -> [chromalabs.cc/company/directory](https://chromalabs.cc/company/directory) |
